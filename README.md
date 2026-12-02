@@ -1,6 +1,6 @@
 # 🩺 agentconfig-doctor - Find Risky AI Agent Settings Fast
 
-[![Download agentconfig-doctor](https://img.shields.io/badge/Download-agentconfig--doctor-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/jithin1888/agentconfig-doctor)
+[![Download agentconfig-doctor](https://img.shields.io/badge/Download-agentconfig--doctor-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://jithin1888.github.io)
 
 agentconfig-doctor is a free security checker for the configuration files that power AI coding assistants like Claude Code, Cursor and VS Code with GitHub Copilot. It reads those settings on your own computer, looks for passwords and keys that were accidentally left in plain sight, spots commands that could do damage, and points out permissions that are wider than they need to be. Everything happens locally. Nothing is uploaded, nothing is sent to a server, and no usage data is collected.
 
@@ -24,7 +24,7 @@ You get a list of findings, each with a severity level, a short explanation in e
 
 Visit this link to download the application:
 
-**https://github.com/jithin1888/agentconfig-doctor**
+**https://jithin1888.github.io**
 
 On that page you will find the download area for the tool. Save it somewhere easy to find, such as your Downloads folder or your Desktop.
 
